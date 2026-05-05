@@ -1,0 +1,18 @@
+
+.banner {
+    width: 960px;
+    height: 275px;
+    border: 1px solid black;
+    display: block;
+    margin: 0 auto;
+}
+.hlink {
+    text-align: center;
+    margin: 10px;
+}
+
+.hlink a {
+    text-decoration: none;
+    margin: 0 10px;
+    color: purple;
+}
